@@ -1,0 +1,17 @@
+{
+  "metric_version": "pilot_v2_exploratory",
+  "shape_weights": {
+    "depth_to_width": 0.15,
+    "normalized_total_length": 0.15,
+    "vertical_orientation": 0.15,
+    "radial_orientation": 0.10,
+    "radial_depth_occupancy": 0.25,
+    "pairwise_3d_distance": 0.20
+  },
+  "branching_weights": {
+    "lateral_axis_count": 0.55,
+    "lateral_attachment_depth": 0.30,
+    "lateral_generation": 0.15
+  },
+  "combined_weights": {"shape": 0.75, "branching": 0.25}
+}

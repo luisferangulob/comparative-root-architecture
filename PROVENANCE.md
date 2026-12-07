@@ -1,0 +1,15 @@
+# Provenance and rights
+
+Suxing Liu and Alexander Bucksch are named authors of [3D_model_descriptor](https://github.com/Computational-Plant-Science/3D_model_descriptor/tree/5a0b017ac8908700bb35c16fc1182e0f258ebf50); the repository credits Wes Bonelli for Docker maintenance/deployment. The upstream [GPL-3.0 license](https://github.com/Computational-Plant-Science/3D_model_descriptor/blob/5a0b017ac8908700bb35c16fc1182e0f258ebf50/LICENSE) applies to that code. Upstream source is not bundled. For 3D phenotyping context, cite Liu, Barrow, Hanlon, Lynch & Bucksch, [DIRT/3D](https://doi.org/10.1093/plphys/kiab311), Plant Physiology 187 (2021), 739–757. The DIRT/3D article is related background, not a citation establishing each quaternion formula or either local spatial extension.
+
+The local research by Luis Angulo includes typed geometry bridges, NumPy/SciPy reproductions of the quaternion formulas (not the complete PLY pipeline), spatial-turning and attachment measures, controlled comparisons, and resolution/export audits. Treat these as contribution boundaries for review, not as a claim of sole authorship or a determination of license compatibility. OpenSimRoot geometry and archived experimental wheat RSML are separate sourced artifacts and are not bundled. Confirm the lab's contribution, attribution and redistribution permissions for each module and figure before release. Formula-level independent implementation is possible; copying/adapting GPL-covered code is different and needs license compliance review. Whether any local implementation constitutes a derivative has not been adjudicated; do not publish until that review is complete.
+
+Candidate files contain selected source functions from the existing local research (exact function bodies except an explanatory baseline docstring and standalone imports). Source paths below are relative to the existing pilot. Hashes identify inputs to the extraction, not an upstream release of the extracted functions.
+
+| Candidate | Local source and SHA-256 |
+| --- | --- |
+| axis_geometry | geometry.py — 615e97160853fc0ea387d418c7dd1a448feaf0e4f17938ea85fdfcc6dbf0cef9; model_descriptor_bridge.py — b0f991d5706ff2d0d7df1db3b2586b7ec5f8ae01d23ac967e3c4092dcba80257 |
+| quaternion_baselines | model_descriptor_bridge.py (above); spatial_turn_experiment.py — 811e107a2216406ec9adfc2e3f6e75c6fc8f96004cbfa17d276ab6c9866b9d3d |
+| spatial_turning | spatial_turn_experiment.py (above); spatial_descriptor_tuning/run.py — 82236b833d0604dd422ede501e7a45116fee5ac199ac3f38ce0406e7aef97c57; spatial_descriptor_final_validation/run.py — 427da3fa768f96da5d6b25ce9eb8b036bc76e33eb8201c12415d050f43390d3f; spatial_comparison/coverage_audit/coverage_audit.py — 4a4d237f142e6eed70f79a048a4c7b25335062a24b6d557f87c44b86697801fb |
+| spatial_branching | spatial_branching_descriptor/audit.py — b7a5c74f28a0b0d31254eba4a51621d3bde73d1711767988c2e9b9d441076957 |
+| centerline_similarity | bean_skeleton_pilot_20261112/run_pilot.py — de0c98792dbbd489b29b63d923d09dd7ff8fa76b0e7011fe9bb409173e503707 |
